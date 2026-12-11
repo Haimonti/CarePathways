@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# data and results live on Google Drive
+*.pkl
+*.pt
+*.npz
+*.csv
+runs/
+raw_csv/
+prepared*/
