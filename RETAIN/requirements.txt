@@ -1,6 +1,0 @@
-numpy
-pandas
-scipy
-scikit-learn
-torch>=2.1
-optuna
